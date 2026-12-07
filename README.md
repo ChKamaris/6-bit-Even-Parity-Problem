@@ -63,7 +63,7 @@ To verify that flipping any single input bit (`Bit 1` through `Bit 6`) consisten
 ### 🔍 Technical Observation
 The two validation metrics capture different aspects of the network's behavior:
 * **Output Flip Accuracy** evaluates whether the thresholded binary predictions (`0` or `1`) obey the parity inversion property.
-* **Probability Symmetry Error** evaluates whether the raw sigmoid probabilities exhibit approximately the same symmetry (`p(x') = 1 - p(x)`).
+* **Probability Symmetry Error** evaluates whether the raw sigmoid probabilities exhibit approximately the same symmetry.
 
 ### 💡 Key Takeaway
 * **Limitations of Standard MLPs:** Since flipping any single input bit always inverts the target output, a standard MLP trained on **50 / 64** samples tends to memorize training patterns, resulting in near-random performance (**~50%**) on unseen combinations.
